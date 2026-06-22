@@ -1,0 +1,31 @@
+# Core Data Science
+numpy==1.26.4
+pandas==2.2.2
+scikit-learn==1.4.2
+matplotlib==3.8.4
+seaborn==0.13.2
+
+# Stock Data
+yfinance==0.2.40
+ta==0.11.0
+
+# NLP / Sentiment
+transformers==4.40.0
+torch==2.3.0
+vaderSentiment==3.3.2
+textblob==0.18.0
+nltk==3.8.1
+tweepy==4.14.0
+
+# Deep Learning for Stock Prediction
+tensorflow==2.16.1
+keras==3.3.3
+
+# Visualization
+plotly==5.22.0
+
+# Utilities
+python-dotenv==1.0.1
+requests==2.32.2
+tqdm==4.66.4
+joblib==1.4.2
